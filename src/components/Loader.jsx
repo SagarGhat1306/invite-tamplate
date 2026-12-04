@@ -1434,7 +1434,7 @@ export default function Loader({ onDone }) {
     gsap.fromTo(q('.ld-wave-inner svg'), { xPercent: -50 }, { xPercent: 0, duration: 2.2, ease: 'none', repeat: -1 }) // drifts the other way
     gsap.to(q('.ld-wave-body svg'), { xPercent: -50, duration: 3, ease: 'none', repeat: -1 })
     gsap.timeline()
-      .fromTo(q('.ld-crown, .ld-tip-beads'), { scaleX: 0.55, scaleY: 0 }, { scaleX: 1.15, scaleY: 1, duration: 0.42, ease: 'power2.out' }, 0)
+      .fromTo(q('.ld-crow n, .ld-tip-beads'), { scaleX: 0.55, scaleY: 0 }, { scaleX: 1.15, scaleY: 1, duration: 0.42, ease: 'power2.out' }, 0)
       .fromTo(q('.ld-jet'), { scaleY: 0 }, { scaleY: 1, duration: 0.4, ease: 'power2.out' }, 0.05)
       .to(q('.ld-crown, .ld-tip-beads'), { scaleX: 1.3, scaleY: 0.15, opacity: 0, duration: 0.5, ease: 'power2.in' }, 0.45)
       .to(q('.ld-jet'), { scaleY: 0, duration: 0.45, ease: 'power2.in' }, 0.45)
